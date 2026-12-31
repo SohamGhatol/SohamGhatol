@@ -1,66 +1,78 @@
-# Hi, I'm Soham Ghatol 👋
+<div align="center">
 
-**AI & Data Science Engineer · Full-Stack Developer · Technical Head @ NEURA**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2563EB,100:06B6D4&height=220&section=header&text=Soham%20Ghatol&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20%C2%B7%20Full-Stack%20%C2%B7%20Backend%20Engineering&descAlignY=58&descSize=18" alt="Soham Ghatol"/>
 
-I'm a B.Tech student in AI & Data Science at MMCOE, Pune. I build ERP systems, FastAPI and Flask backends, and AI-powered applications.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=600&lines=I+build+ERP+systems;I+build+FastAPI+and+Flask+backends;I+build+AI-powered+applications;Technical+Head+%40+NEURA" alt="What I build"/>
 
-🟢 **Open to AI and full-stack internships**
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-06B6D4?style=for-the-badge&logo=vercel&logoColor=white&labelColor=101112)](https://soham-ghatol-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&labelColor=101112)](https://www.linkedin.com/in/soham-ghatol-8579b936a)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Solve-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=101112)](https://leetcode.com/u/SohamGhatol/)
+[![Email](https://img.shields.io/badge/Email-Write-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=101112)](mailto:sohamns206@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-101112?style=for-the-badge&logo=vercel&logoColor=white)](https://soham-ghatol-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/soham-ghatol-8579b936a)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/SohamGhatol/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sohamns206@gmail.com)
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## 🧠 About me
 
-| Project | What it does | Built with |
+```python
+class Soham:
+    role      = "AI & Data Science Engineer | Full-Stack Developer"
+    education = "B.Tech AI & DS @ MMCOE, Pune (2025-2028)"
+    leading   = "Technical Head @ NEURA"
+    focus     = ["Backend APIs", "Applied AI", "Computer Vision", "LangChain"]
+    open_to   = "AI & Full-Stack Internships"
+```
+
+## 🔨 Featured builds
+
+| Project | What it does | Stack |
 |---|---|---|
-| [**Medi_Flow**](https://github.com/SohamGhatol/Medi_Flow) | Pharmacy management and online medicine ordering, with prescription OCR and concurrency-safe stock allocation | React, Flask, PostgreSQL, OpenCV, Tesseract |
-| [**FoodShield**](https://github.com/SohamGhatol/FoodShield) | AI-assisted detection of food delivery refund fraud using image checks and metadata analysis | React, Spring Boot, Flask, TensorFlow, Docker |
-| [**X12-Clarity**](https://github.com/SohamGhatol/X12-Clarity) | AI-powered web platform that makes EDI X12 healthcare files interactive and easier to understand | AI, Web |
-| **NEURA Arena** *(private, co-developed)* | Prompt engineering hackathon platform with asynchronous LLM scoring and leaderboards | FastAPI, PostgreSQL, SQLAlchemy, Groq API |
+| 💊 [**Medi_Flow**](https://github.com/SohamGhatol/Medi_Flow) | Pharmacy management and medicine ordering with prescription OCR | React · Flask · PostgreSQL · OpenCV |
+| 🛡️ [**FoodShield**](https://github.com/SohamGhatol/FoodShield) | AI-assisted food delivery refund fraud detection | React · Spring Boot · TensorFlow · Docker |
+| 🏥 [**X12-Clarity**](https://github.com/SohamGhatol/X12-Clarity) | Makes EDI X12 healthcare files interactive and easier to read | AI · Web |
+| 🧠 **NEURA Arena** *(private, co-developed)* | Prompt engineering hackathon platform with LLM scoring | FastAPI · PostgreSQL · Groq API |
 
-## 🛠️ Tech Stack
+## 🏆 Highlights
 
-**Languages**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+<div align="center">
 
-**Web & Backend**<br>
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+| 🚀 | 💼 | 🎓 | ☁️ |
+|:---:|:---:|:---:|:---:|
+| **Technical Head**<br>NEURA, MMCOE | **2 Internships**<br>Vikrant Novatech · Mountreach | **8.61 CGPA**<br>B.Tech AI & DS | **AWS Academy**<br>Cloud Foundations |
 
-**AI / ML**<br>
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+</div>
 
-**Databases & Tools**<br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+## 💼 Tech stack
 
-## 💼 Experience
+<div align="center">
+<img src="https://skillicons.dev/icons?i=py,cpp,js,php,html,css,react,fastapi,flask,django,spring,pytorch&perline=12" alt="Python, C++, JavaScript, PHP, HTML, CSS, React, FastAPI, Flask, Django, Spring, PyTorch"/>
+<br>
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv,postgres,mysql,redis,sqlite,docker,git,github,linux,aws&perline=12" alt="TensorFlow, scikit-learn, OpenCV, PostgreSQL, MySQL, Redis, SQLite, Docker, Git, GitHub, Linux, AWS"/>
+</div>
 
-- **Technical Head**, NEURA (AI & Data Science community, MMCOE) · Sep 2026 – Present
-- **Software Developer Intern**, Vikrant Novatech · Apr – Jun 2026<br>ERP modules for transport, hotel and gym management
-- **Android Developer Intern**, Mountreach Solution · Jun – Jul 2024
+## 📊 GitHub stats
 
-## 🎓 Education & Certifications
+<div align="center">
 
-- **B.Tech, AI & Data Science**, MMCOE Pune · 2025 – 2028 · CGPA 8.61
-- **Diploma, Computer Engineering**, Government Polytechnic, Arvi · 91.03%
-- AWS Academy Cloud Foundations · SQL Masterclass (Udemy) · DSA (Udemy)
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SohamGhatol&theme=tokyonight" alt="Profile summary"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SohamGhatol&theme=tokyonight" alt="Languages by repository"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SohamGhatol&theme=tokyonight" alt="GitHub statistics"/>
+
+<img src="https://streak-stats.demolab.com?user=SohamGhatol&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SohamGhatol&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
+
+</div>
+
+## 🐍 Watch my contributions get eaten
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SohamGhatol/SohamGhatol/output/snake-dark.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/SohamGhatol/SohamGhatol/output/snake.svg" alt="Snake eating my contribution graph"/>
+</picture>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2563EB,100:06B6D4&height=120&section=footer" alt=""/>
+</div>
